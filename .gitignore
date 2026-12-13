@@ -1,0 +1,33 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Medical Imaging Volumes & Large Model Checkpoints (Never commit patient scans or >100MB binaries)
+*.dcm
+*.nii
+*.nii.gz
+*.npy
+*.npz
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.onnx
+*.zip
+*.tar.gz
+
+# Raw Patient Clinical / Genomic Tables (Download directly from TCIA)
+data/
+*.csv
+*.xlsx
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

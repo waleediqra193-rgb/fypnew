@@ -1,0 +1,13 @@
+{
+    "channel_names": {
+        "0": "CT"
+    },
+    "labels": {
+        "background": 0,
+        "tumour": 1
+    },
+    "numTraining": 71,
+    "file_ending": ".nii.gz",
+    "name": "Dataset001_LungCancer",
+    "description": "87 CT scans of thorax with labeled tumours. 71 to training set and 16 for testing."
+}
